@@ -24,7 +24,7 @@ I, like everyone in this lost world, use LLMs for my daily work: boilerplate, sc
 
 For transparency I'll state in every README how I wrote the code, with these badges:
 
-- ![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written. Reasoning is human; the LLM is used like a search engine++ for looking up documentation._
+- ![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written. Reasoning is human; the LLM could be used like a search engine++ for looking up documentation._
 
 - ![Badge](https://img.shields.io/badge/AI-Assisted-orange?logo=github) _For a project handled by a human, with human review, combining human code and AI-generated code. The LLM is like a collaborator._
 
