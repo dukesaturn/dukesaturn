@@ -2,7 +2,7 @@
 
 First of all, I'm not against AI, I'm against this AI hysteria in the world.
 
-> AI is like God!1! Have you seen that it escaped from a sandbox?
+> AI is amazing!1! Have you seen that it escaped from a sandbox?
 
  _That was badly configured._
 
@@ -24,15 +24,14 @@ I, like everyone in this lost world, use LLMs for my daily work: boilerplate, sc
 
 For transparency I'll state in every README how I wrote the code, with these badges:
 
-- ![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written._
+- ![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written. Brainstorming with an LLM is allowed, generated code is not._
 
 - ![Badge](https://img.shields.io/badge/AI-Assisted-orange?logo=github) _For a project handled by a human, with human review, combining human code and AI-generated code. The LLM is a collaborator._
 
-- ![Badge](https://img.shields.io/badge/AI-Generated-red?logo=github) _For code that is entirely AI-generated._
+- ![Badge](https://img.shields.io/badge/AI-Generated-red?logo=github) _For code that is entirely AI-generated, not necessarily reviewed._
 
-## Most of the projects will be human-written, for several reasons.
+## Why many projects will be human-written
 
-- I don't give a fuck about the assertion `productivity == speed`. I don't think so. Quality is attention.
-- I already have a job in tech, so this space is to try technologies, study algorithms, and work on my side projects that I prefer to write with the right care. 
-- I think that if all of us use only LLMs to generate code, we'll become the stupidest generation in human history. So I'm here to maintain and improve my skills.
+- Projects I love and want to dig into, I write by hand: I don't give a fuck about speed there. The boring ones, which I need but teach me nothing new, I build with AI.
+- I already have a job in tech, so this space is for trying technologies, studying algorithms and building my side projects.
 - I like programming a lot. So I wanna code manually. This could be the only reason.
