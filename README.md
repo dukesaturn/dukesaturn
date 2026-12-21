@@ -8,10 +8,3 @@ For transparency, I'll state in every README how I wrote the code, using these b
 
 - ![AI-Generated](https://img.shields.io/badge/AI-Generated-red?logo=github) _For code that is entirely AI-generated, but led by a human._
 
-## Why some projects will be human-written
-
-- Projects I love and want to dig into, I write by hand: I don't give a fuck about speed there. The boring ones, which I need but that teach me nothing new, I build with AI.
-- I already have a job in tech, so this space is for trying out technologies, studying algorithms and building my side projects.
-- I really like programming, so I want to code by hand. That alone is reason enough.
-
-_I'll use AI for experiments._
