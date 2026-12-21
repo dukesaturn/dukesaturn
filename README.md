@@ -1,37 +1,17 @@
 ## Self Disclosure
 
-First of all, I'm not against AI, I'm against this AI hysteria in the world.
+For transparency, I'll state in every README how I wrote the code, using these badges:
 
-> AI is amazing!1! Have you seen that it escaped from a sandbox?
+- ![Human-Written](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written. The reasoning is human; an LLM may be used like a search engine++ to look up documentation._
 
- _That was badly configured._
+- ![AI-Assisted](https://img.shields.io/badge/AI-Assisted-orange?logo=github) _For a project led by a human, with human review, combining human-written and AI-generated code. The LLM is like a collaborator._
 
-> The model is **too dangerous to release**...
+- ![AI-Generated](https://img.shields.io/badge/AI-Generated-red?logo=github) _For code that is entirely AI-generated, but led by a human._
 
-_But it'll be released after a month_.
+## Why some projects will be human-written
 
-> AI has cracked cryptography
->
- 🙄 ...
+- Projects I love and want to dig into, I write by hand: I don't give a fuck about speed there. The boring ones, which I need but that teach me nothing new, I build with AI.
+- I already have a job in tech, so this space is for trying out technologies, studying algorithms and building my side projects.
+- I really like programming, so I want to code by hand. That alone is reason enough.
 
-
-I, like everyone in this lost world, use LLMs for my daily work: boilerplate, scaffolding, non-critical code, and code that you would be able to write even if you were drunk or in the dark; I'm horrified by the glorification of speed metrics and the current habits of deploying unreviewed code in production. And by the overrating of LLM capabilities, as if they were a digital God.
-
-![Img](https://imgs.search.brave.com/OOklvNRsgb9dDkyeASnTJboA77NOHHlQUk6dZe5WE7c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y2luZW1hdG9ncmFm/by5pdC9pbWFnZS1z/ZXJ2aWNlL3ZpZXcv/YWNlUHVibGljL2Fs/aWFzL2NvbnRlbnRp/ZC9NVFl5T1RBNFlU/a3RaRGt5WXkwMC8w/LzIwMDEtb2Rpc3Nl/YS1uZWxsby1zcGF6/aW8td2VicGhvdG8u/d2VicD9mPTN4MiZx/PTAuNzUmdz0zODQw)
-
-
-## Badges
-
-For transparency I'll state in every README how I wrote the code, with these badges:
-
-- ![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github) _For code that is entirely human-written. Reasoning is human; the LLM could be used like a search engine++ for looking up documentation._
-
-- ![Badge](https://img.shields.io/badge/AI-Assisted-orange?logo=github) _For a project handled by a human, with human review, combining human code and AI-generated code. The LLM is like a collaborator._
-
-- ![Badge](https://img.shields.io/badge/AI-Generated-red?logo=github) _For code that is entirely AI-generated, not necessarily reviewed._
-
-## Why many projects will be human-written
-
-- Projects I love and want to dig into, I write by hand: I don't give a fuck about speed there. The boring ones, which I need but teach me nothing new, I build with AI.
-- I already have a job in tech, so this space is for trying technologies, studying algorithms and building my side projects.
-- I like programming a lot. So I wanna code manually. This could be the only reason.
+_I'll use AI for experiments._
